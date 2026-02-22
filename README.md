@@ -1,0 +1,9 @@
+This project required processing a CSV file containing course information for the Computer Science department at ABCU, a ficticious university. The application needed to display a menu for navigation, load and validate course information, and display it.
+
+Since this was for a Data Structures and Algorithms course, the primary focus was on choosing an appropriate structure for storing data and on valid pseudocode in light of time and space complexity.
+
+I approached this problem looking at the various steps involved and what data structures lent themselves to solving each step. This brought me to using vectors for initial loading and validation and ultimately a binary search tree as a final storage mechanism. This combination worked well for quick data validation, but also for quick search and traversal of the entire course catalog.
+
+I am not used to writing an entire project in pseudocode in Word and the experience was not my favorite. I also have not written a lot of C++. The combination did end up giving me several issues to sort through once I started translating my pseudocode into code in the IDE. Being able to start with the smaller independent functions and constantly testing of the application throughout development helped expose the issues I needed to resolve. Adding bad data to the CSV allowed me to test my error handling.
+
+At work I primarily work in C# so getting to work in other languages that I'm less comfortable with is always a little challenging, but I always learn something when I do. C++ has fewer guardrails and being forced to consider additional safety issues makes me a better coder. Looking at the finished code I already have things I would change about the way the code is organized, but overall I feel that the finished project is readable and maintainable.
